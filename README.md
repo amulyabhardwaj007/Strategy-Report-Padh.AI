@@ -10,8 +10,8 @@ This repository contains a comprehensive **growth strategy report** for *Padh.Ai
 - Retention strategies: referrals, friend tracking, and milestone rewards
 - Product improvement recommendations to enhance user experience
 
-##  Contents
-- `Strategy_Report_for_PadhAi.pdf` – Full detailed report
+## Contents
+- `Strategy Report for Padh.Ai by Amulya Bhardwaj.pdf` - Full detailed report
 
-## 🚀 Impact
+## Impact
 Outlines how Padh.Ai can achieve **100K+ monthly users** through scalable community growth, gamification, and data-driven engagement.
